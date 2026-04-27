@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rustlers Front Street Grill</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background: url('https://images.unsplash.com/photo-1555992336-03a23c7b20ee') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+header p {
+    font-size: 20px;
+}
+
+/* NAV */
+nav {
+    background: #7a1f1f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTION */
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #7a1f1f;
+}
+
+/* MENU GRID */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.menu-item {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* HOURS */
+.hours {
+    background: #333;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background: #7a1f1f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rustlers</h1>
+    <p>Front Street Grill • Lynden, WA</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#hours">Hours</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="section">
+    <h2>Welcome</h2>
+    <p>
+        A Lynden favorite serving hearty American comfort food for breakfast,
+        lunch, and dinner. From burgers and ribs to homemade pies,
+        Rustlers is the place locals come back to again and again.
+    </p>
+</section>
+
+<section id="menu" class="section">
+    <h2>Popular Items</h2>
+
+    <div class="menu">
+        <div class="menu-item">
+            <h3>Bacon Cheddar Burger</h3>
+            <p>Juicy, loaded, and served with crispy fries</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>Eggs Benedict</h3>
+            <p>Classic breakfast favorite</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>Fish & Chips</h3>
+            <p>Crispy, golden, and local favorite</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>Homemade Pies</h3>
+            <p>Dutch apple, chocolate cream, and more</p>
+        </div>
+    </div>
+</section>
+
+<section id="hours" class="section hours">
+    <h2>Hours</h2>
+    <p>Sunday: 7am – 8pm</p>
+    <p>Monday: 7am – 8:30pm</p>
+    <p>Tuesday–Thursday: 6am – 8:30pm</p>
+    <p>Friday–Saturday: 6am – 9:30pm</p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Visit Us</h2>
+    <p>405 Front Street, Lynden, WA</p>
+    <p>Phone: (360) 354-2174</p>
+</section>
+
+<footer>
+    <p>© 2026 Rustlers Front Street Grill</p>
+</footer>
+
+</body>
+</html>
